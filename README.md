@@ -164,7 +164,7 @@ Search for the relevant number, email, or address across the HTML files before c
 
 This repository requires no build command. Upload or publish the contents of `KEN Website/` to any static web host.
 
-For GitHub Pages, configure the Pages source so the deployed site starts in `KEN Website/`. If GitHub Pages serves the repository root instead, move or copy the contents of `KEN Website/` to the repository root, or use a repository/branch layout that has `index.html` at the published root.
+For GitHub Pages, publish the repository root (`main` branch, `/`). The root `index.html` redirects visitors to `KEN Website/`, where the website and its assets are stored. For other static hosts, publish the contents of `KEN Website/`.
 
 Before deployment:
 
