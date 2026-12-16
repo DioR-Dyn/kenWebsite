@@ -1,11 +1,11 @@
-# Kim's Schools Website
+# KEN and KPS Static Website
 
-The root `index.html` is the KEN Kim's Educare Nursery website. The Kim's Primary School site is at `kps/index.html`. Both school sections link to each other.
+This directory contains the complete static website for KEN Kim's Educare Nursery and Kim's Primary School.
 
-KPS photography can be added to `images/` with these filenames:
+See the [repository README](../README.md) for full project structure, local preview instructions, deployment notes, content update guidance, and accessibility details.
 
-- `kps-campus.jpg`
-- `kps-learning.jpg`
-- `kps-community.jpg`
-- `kps-activities.jpg`
-- `kps-classroom.jpg`
+- Nursery entry point: [`index.html`](index.html)
+- KPS entry point: [`kps/index.html`](kps/index.html)
+- Nursery styles: [`site.css`](site.css)
+- KPS styles: [`kps/kps.css`](kps/kps.css)
+- Shared JavaScript: [`site.js`](site.js)
